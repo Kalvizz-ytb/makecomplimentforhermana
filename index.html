@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🥰🥰🥰🥰🥰🥰</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+:root{
+
+--bg:#070707;
+--card:rgba(15,15,15,.45);
+--accent:#8d0b25;
+--accent2:#d41d43;
+--text:#f5f5f5;
+--border:rgba(255,255,255,.08);
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+overflow:hidden;
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:
+radial-gradient(circle at top,#4b0013 0%,transparent 35%),
+radial-gradient(circle at bottom,#2a000d 0%,transparent 45%),
+linear-gradient(160deg,#020202,#090909,#0e0005);
+
+font-family:"Cormorant Garamond",serif;
+color:white;
+
+}
+
+
+/* --------------------------- */
+/* Fond lumineux */
+/* --------------------------- */
+
+body::before{
+
+content:"";
+
+position:fixed;
+inset:0;
+
+background:
+
+radial-gradient(circle at 20% 20%,rgba(255,0,70,.15),transparent 25%),
+
+radial-gradient(circle at 80% 75%,rgba(180,0,50,.18),transparent 30%),
+
+radial-gradient(circle at center,transparent,#000 85%);
+
+filter:blur(60px);
+
+animation:pulse 8s ease-in-out infinite alternate;
+
+z-index:-3;
+
+}
+
+@keyframes pulse{
+
+from{
+
+transform:scale(1);
+
+}
+
+to{
+
+transform:scale(1.15);
+
+}
+
+}
+
+
+/* --------------------------- */
+/* Brouillard */
+/* --------------------------- */
+
+body::after{
+
+content:"";
+
+position:fixed;
+inset:-50%;
+
+background:url("https://www.transparenttextures.com/patterns/foggy-birds.png");
+
+opacity:.08;
+
+animation:fog 40s linear infinite;
+
+z-index:-2;
+
+}
+
+@keyframes fog{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(-800px);
+
+}
+
+}
+
+
+/* --------------------------- */
+/* Carte principale */
+/* --------------------------- */
+
+.container{
+
+width:min(92%,700px);
+
+padding:60px;
+
+border-radius:35px;
+
+background:rgba(18,18,18,.45);
+
+backdrop-filter:blur(25px);
+
+-webkit-backdrop-filter:blur(25px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 0 40px rgba(0,0,0,.7),
+
+0 0 90px rgba(150,0,40,.2),
+
+inset 0 0 40px rgba(255,255,255,.03);
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+/* Reflet */
+
+.container::before{
+
+content:"";
+
+position:absolute;
+
+top:-200px;
+
+left:-120px;
+
+width:250px;
+
+height:700px;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+animation:shine 9s linear infinite;
+
+}
+
+@keyframes shine{
+
+from{
+
+left:-250px;
+
+}
+
+to{
+
+left:900px;
+
+}
+
+}
+
+
+/* --------------------------- */
+
+h1{
+
+font-family:"Cinzel",serif;
+
+font-size:3rem;
+
+font-weight:700;
+
+letter-spacing:4px;
+
+text-transform:uppercase;
+
+color:white;
+
+text-shadow:
+
+0 0 10px rgba(255,255,255,.15),
+
+0 0 25px rgba(210,20,70,.5);
+
+margin-bottom:55px;
+
+}
+
+
+/* --------------------------- */
+
+button{
+
+padding:18px 50px;
+
+border:none;
+
+border-radius:100px;
+
+background:linear-gradient(
+
+135deg,
+
+#5c0018,
+
+#c10e3b,
+
+#ff3467
+
+);
+
+background-size:250%;
+
+cursor:pointer;
+
+font-size:1.1rem;
+
+letter-spacing:2px;
+
+text-transform:uppercase;
+
+font-family:"Cinzel",serif;
+
+font-weight:600;
+
+color:white;
+
+transition:.35s;
+
+box-shadow:
+
+0 0 30px rgba(255,20,80,.45),
+
+0 0 60px rgba(120,0,30,.25);
+
+}
+
+button:hover{
+
+transform:translateY(-5px) scale(1.04);
+
+background-position:right;
+
+box-shadow:
+
+0 0 45px rgba(255,50,90,.8),
+
+0 0 90px rgba(255,0,80,.35);
+
+}
+
+button:active{
+
+transform:scale(.97);
+
+}
+
+
+/* --------------------------- */
+
+.heart{
+
+font-size:26px;
+
+margin-right:8px;
+
+animation:heart 2s ease infinite;
+
+display:inline-block;
+
+}
+
+@keyframes heart{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.25);
+
+}
+
+}
+
+
+/* --------------------------- */
+
+#compliment{
+
+margin-top:45px;
+
+padding:40px;
+
+border-radius:22px;
+
+background:rgba(255,255,255,.04);
+
+border:1px solid rgba(255,255,255,.08);
+
+font-size:2rem;
+
+font-weight:400;
+
+line-height:1.7;
+
+opacity:0;
+
+transform:translateY(30px);
+
+transition:.6s;
+
+box-shadow:
+
+0 0 25px rgba(255,255,255,.02),
+
+0 0 45px rgba(160,0,50,.18);
+
+}
+
+#compliment.visible{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+/* --------------------------- */
+
+.progress-container{
+
+width:100%;
+
+height:4px;
+
+margin:35px auto;
+
+border-radius:50px;
+
+background:rgba(255,255,255,.08);
+
+overflow:hidden;
+
+}
+
+.progress-bar{
+
+width:0;
+
+height:100%;
+
+background:linear-gradient(
+
+90deg,
+
+#680019,
+
+#ff3c71
+
+);
+
+box-shadow:
+
+0 0 20px #ff2c63;
+
+transition:1s;
+
+}
+
+.loading{
+
+width:100%;
+
+}
+
+
+/* --------------------------- */
+/* Particules */
+/* --------------------------- */
+
+.spark{
+
+position:fixed;
+
+width:4px;
+
+height:4px;
+
+border-radius:50%;
+
+background:white;
+
+box-shadow:0 0 12px white;
+
+animation:spark 8s linear infinite;
+
+opacity:.5;
+
+}
+
+@keyframes spark{
+
+from{
+
+transform:translateY(100vh);
+
+}
+
+to{
+
+transform:translateY(-100vh);
+
+}
+
+}
+
+
+/* --------------------------- */
+
+@media(max-width:700px){
+
+.container{
+
+padding:35px;
+
+}
+
+h1{
+
+font-size:2rem;
+
+}
+
+#compliment{
+
+font-size:1.45rem;
+
+}
+
+button{
+
+width:100%;
+
+font-size:1rem;
+
+}
+
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Un petit moment de bonheur</h1>
+        <button onclick="showCompliment()" id="complimentButton">
+            <span class="heart">♥</span>
+           Voit la vérité
+        </button>
+        <div class="progress-container" id="progressContainer">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div id="compliment"></div>
+    </div>
+
+    <script>
+        const compliments = [
+
+"Il paraît que les âmes sœurs sont toujours amoureuses. Je crois que le destin s'est trompé, parce que la mienne, c'est toi. ❤️",
+
+"Tu es la preuve qu'on peut aimer quelqu'un plus que les mots ne savent le dire.",
+
+"Tu n'es pas ma sœur de sang, mais tu es ma famille de cœur. 🤍",
+
+"Si un jour tout s'écroule, je veux que tu saches que je serai toujours de ton côté.",
+
+"Tu es la personne qui transforme mes pires journées en souvenirs supportables.",
+
+"Peu importe les kilomètres ou le temps, tu resteras toujours ma maison. 🏡",
+
+"On dit que certaines rencontres changent une vie. Toi, tu as changé la mienne.",
+
+"Tu es mon endroit préféré dans ce monde.",
+
+"Merci d'exister. Sans toi, beaucoup de choses n'auraient plus la même couleur.",
+
+"Je ne te promets pas une vie parfaite. Je te promets de ne jamais te laisser seule.",
+
+"Tu connais des parties de moi que presque personne ne connaît, et pourtant tu es restée.",
+
+"Tu es la définition même de la loyauté.",
+
+"Même quand je n'arrive plus à croire en moi, tu y arrives pour deux.",
+
+"Tu es mon exception préférée.",
+
+"Si les étoiles avaient un prénom, l'une d'elles porterait le tien.",
+
+"Tu es la plus belle rencontre que la vie m'ait offerte.",
+
+"Certaines personnes passent dans une vie. Toi, tu y as construit une maison.",
+
+"Peu importe ce que l'avenir nous réserve, tu auras toujours une place dans mon cœur.",
+
+"Tu es ma personne préférée, aujourd'hui, demain et longtemps après.",
+
+"Merci d'être cette lumière que je retrouve toujours."
+
+"Eres mi hogar incluso cuando el mundo se siente perdido. ❤️",
+
+"No todas las almas gemelas nacieron para enamorarse. Algunas nacieron para salvarse mutuamente.",
+
+"Gracias por existir, porque desde que llegaste todo tiene más sentido.",
+
+"Mi lugar favorito siempre será donde estés tú.",
+
+"Cuando sonríes, incluso mis peores días dejan de doler.",
+
+"Eres la casualidad más bonita que me regaló la vida.",
+
+"Si pudiera elegir a alguien una y otra vez, siempre serías tú.",
+
+"Hay personas que pasan por nuestra vida. Tú decidiste quedarte.",
+
+"Eres la hermana que el destino olvidó darme.",
+
+"Contigo aprendí que el amor más fuerte no siempre es romántico.",
+
+"Prometo estar contigo incluso cuando todo lo demás desaparezca.",
+
+"Nunca dudes de una cosa: siempre tendrás un lugar en mi corazón.",
+
+"Tu felicidad siempre será una de mis prioridades.",
+
+"Cada recuerdo contigo vale más que mil palabras.",
+
+"Eres mi paz en medio del caos.",
+
+"Las estrellas brillan menos desde que te conocí.",
+
+"No importa cuánto cambie el mundo, tú seguirás siendo mi persona favorita.",
+
+"Gracias por conocer mi peor versión y seguir aquí.",
+
+"Si algún día olvidas cuánto vales, volveré a recordártelo.",
+
+"Eres mi alma gemela, aunque nuestro destino nunca haya sido el romance. ❤️"
+
+];
+];
+        async function showCompliment() {
+            const button = document.getElementById('complimentButton');
+            const complimentDiv = document.getElementById('compliment');
+            const heartSpan = document.querySelector('.heart');
+            const progressContainer = document.getElementById('progressContainer');
+            const progressBar = document.getElementById('progressBar');
+            
+            // Désactive le bouton pendant le chargement
+            button.disabled = true;
+            
+            // Animation du cœur
+            heartSpan.classList.add('bounce');
+            
+            // Réinitialise et affiche la barre de progression
+            progressBar.classList.remove('loading');
+            progressContainer.classList.add('visible');
+            
+            // Force le navigateur à recalculer les styles
+            void progressBar.offsetWidth;
+            
+            // Démarre l'animation de la barre
+            progressBar.classList.add('loading');
+
+            // Attend que la barre de chargement soit presque terminée
+            await new Promise(resolve => setTimeout(resolve, 1000));
+            
+            // Sélection aléatoire d'un compliment
+            const randomIndex = Math.floor(Math.random() * compliments.length);
+            complimentDiv.textContent = compliments[randomIndex];
+            complimentDiv.classList.add('visible');
+            
+            // Nettoie les animations
+            setTimeout(() => {
+                heartSpan.classList.remove('bounce');
+                progressContainer.classList.remove('visible');
+                button.disabled = false;
+            }, 200);
+        }
+    </script>
+</body>
+</html>
