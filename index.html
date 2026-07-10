@@ -507,7 +507,28 @@ width:100%;
 font-size:1rem;
 
 }
+    .bounce{
+    animation:heartBounce .5s;
+}
 
+@keyframes heartBounce{
+
+0%{
+transform:scale(1);
+}
+
+40%{
+transform:scale(1.45);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.visible{
+opacity:1 !important;
 }
     </style>
 </head>
@@ -565,7 +586,7 @@ font-size:1rem;
 
 "Tu es ma personne préférée, aujourd'hui, demain et longtemps après.",
 
-"Merci d'être cette lumière que je retrouve toujours."
+"Merci d'être cette lumière que je retrouve toujours.",
 
 "Eres mi hogar incluso cuando el mundo se siente perdido. ❤️",
 
@@ -608,7 +629,7 @@ font-size:1rem;
 "Eres mi alma gemela, aunque nuestro destino nunca haya sido el romance. ❤️"
 
 ];
-];
+
         async function showCompliment() {
             const button = document.getElementById('complimentButton');
             const complimentDiv = document.getElementById('compliment');
